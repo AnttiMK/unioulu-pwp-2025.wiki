@@ -39,6 +39,9 @@ You can get a maximum of 5 points after completing this Chapter. More detailed e
 
 # RESTful API description
 ## Overview
+
+We will implement a online restaurant ordering and reservation system. It will include a menu database, ordering system, table reservations, clients database and ingredients database. The ordering and reservation system is open for users to modify. Users can order food, or make reservations by registering their names. The orders will automatically "consume" ingredients, and update the menu accordingly. If a certain ingredient runs out, the items that use it, will be removed from the menu.
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
@@ -53,8 +56,6 @@ Describe the API briefly and comment what is the main functionality that it expo
 A really short version of an overview for the RESTful Web API could be: 
 
 <em>“The discussion forum Web API offers different functionalities to structure non-real-time conversations among the people of a group about topics they are interested in certain topic. Messages are grouped in Threads, that at the same time are grouped in Topics. The messages are accessible to anyone, but posts can only be created by providing credentials of a registered user [...] This API could exist as part of an online learning environment system where it is responsible for offering discussion forum features that can be included in other components of the learning environment. For example, a programming task (managed by a different component) can include its own discussion board managed by the discussion forum API[...]“</em>
-
-We will implement a online restaurant ordering and reservation system. It will include a menu database, ordering system, table reservations, clients database and ingredients database. The ordering and reservation system is open for users to modify. Users can order food, or make reservations by registering their names. The orders will automatically "consume" ingredients, and update the menu accordingly. If a certain ingredient runs out, the items that use it, will be removed from the menu.
 
 
 </bloquote>
