@@ -40,8 +40,6 @@ You can get a maximum of 5 points after completing this Chapter. More detailed e
 # RESTful API description
 ## Overview
 
-We will implement a online restaurant ordering and reservation system. It will include a menu database, ordering system, table reservations, clients database and ingredients database. The ordering and reservation system is open for users to modify. Users can order food, or make reservations by registering their names. The orders will automatically "consume" ingredients, and update the menu accordingly. If a certain ingredient runs out, the items that use it, will be removed from the menu.
-
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
@@ -64,7 +62,7 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: *Write your description here*
+We will implement a online restaurant ordering and reservation system. It will include a menu database, ordering system, table reservations, clients database and ingredients database. The ordering and reservation system is open for users to modify. Users can order food, or make reservations by registering their names. The orders will automatically "consume" ingredients, and update the menu accordingly. If a certain ingredient runs out, the items that use it, will be removed from the menu.
 
 ---
 
