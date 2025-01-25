@@ -2,8 +2,8 @@
 |:--------------------------------------: |:----| 
 |**Group Number**|     |                        
 |**Project title** |    |                       
-|Author 1 name|         |                 
-|Author 2 name|         |                
-|Author 3 name|         |                   
-|Author 4 name|         |                               
+|Author 1 name|Antti Koponen|                 
+|Author 2 name|Eemeli Huotari|                
+|Author 3 name|Markus Teuhola|                   
+|Author 4 name|Matias Paavilainen|                               
 |Evaluation mode |      |                   
