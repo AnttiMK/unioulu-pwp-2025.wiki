@@ -113,6 +113,9 @@ Describe at least one client and one service that could use your Web API. You mu
 
 :pencil2: *Write your text here*
 
+Restaurant clients can use the API with a phone app for example, to place orders, or reserve tables and view the menu. The restaurants can use the API to manage the orders, and their inventory.
+
+---
 
 
 ## Related work
