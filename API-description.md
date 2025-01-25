@@ -62,7 +62,7 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-We will implement an online restaurant ordering and reservation system. It will include a menu database, ordering system, table reservations, clients database and ingredients database. Users can order food, or make reservations by registering their names. The orders will automatically "consume" ingredients, and update the menu accordingly. If a certain ingredient runs out, the items that use it, will be removed from the menu.
+We will implement an online restaurant ordering and reservation system. It will include a menu database, ordering system, table reservations, clients database and ingredients database. Users can order food, or make reservations by registering their names. 
 
 ---
 
@@ -92,6 +92,8 @@ This section is important because it outlines the concepts that you will later i
 ---
 
 :pencil2: *Write your text here and draw the diagram*
+
+The orders will automatically "consume" ingredients, and update the menu accordingly. If a certain ingredient runs out, the items that use it, will be removed from the menu.
 
 ---
 
