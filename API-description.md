@@ -138,8 +138,6 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 
-[https://github.com/KubaTworek/Restaurant-Management-System](https://github.com/KubaTworek/Restaurant-Management-System)
-
 [https://github.com/lucasmro/restaurant-api](https://github.com/lucasmro/restaurant-api)
 
 ---
