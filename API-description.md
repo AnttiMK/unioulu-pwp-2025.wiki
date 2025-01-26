@@ -93,6 +93,9 @@ This section is important because it outlines the concepts that you will later i
 
 :pencil2: *Write your text here and draw the diagram*
 
+![image](https://github.com/user-attachments/assets/9f6e51ec-645a-4bdb-9dbf-aea0b909d099)
+
+
 The orders will automatically "consume" ingredients, and update the menu accordingly. If a certain ingredient runs out, the items that use it, will be removed from the menu.
 
 ---
