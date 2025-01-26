@@ -110,6 +110,8 @@ Reservations have ids, number of people, date and time, duration and reservation
 Users make Reservations. Reservations are linked to a specific User (submitter). Each Order is placed by a User.
 Table is linked to the reservation id. Order contains Menu Items and Menu Items consist of Ingredients. When an Order is placed, the Ingredients required for the Menu Items are consumed. Table is linked to an Order. Staff can see reservations, orders and the number of available ingredients.
 
+The database is linked to some business logic of the restaurant that uses this API. Through HTTP requests and responses, the business logic can then be linked to clients, for both restaurant customers and staff. 
+
 ---
 
 ## API uses
