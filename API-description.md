@@ -93,9 +93,9 @@ This section is important because it outlines the concepts that you will later i
 
 :pencil2: *Write your text here and draw the diagram*
 
-![image](https://github.com/user-attachments/assets/9f6e51ec-645a-4bdb-9dbf-aea0b909d099)
+![image](https://github.com/user-attachments/assets/48ba6e74-3553-4ef5-b255-b5b2a06020fe)
 
-Each Table has a certain number of available seats, Users can input the number of people and see the availability of tables based on where there is enough seats. Users can reserve the tables that are available and have enough seats available.
+Each Table has a certain number of available seats, Users can input the number of people and see the availability of tables based on where there is enough seats. Users can reserve the available tables and have enough seats available.
 
 Staff members manage the Orders and Tables
 
