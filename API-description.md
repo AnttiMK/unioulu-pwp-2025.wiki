@@ -62,7 +62,7 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-We will implement an online restaurant order management system. It will include a menu database, ordering system, table reservations, clients database and ingredients database. The restaurant can use it to keep track of their orders and inventory. Users can order food, or make reservations by registering their names. 
+We will implement an online restaurant order management system. It will include a menu database, ordering system, table reservations, clients database and ingredients database. The restaurant can use it to keep track of their orders and inventory. Users can make reservations and order food using their names. After reserving a table, the users can check the table number, and see the status of their order.
 
 ---
 
@@ -113,7 +113,7 @@ Describe at least one client and one service that could use your Web API. You mu
 
 :pencil2: *Write your text here*
 
-Restaurant clients can use the API with a phone app for example, to place orders, or reserve tables and view the menu. The restaurants can use the API to manage the orders, and their inventory.
+Restaurant customers can use the API with, for example, a phone app to reserve tables, view the menu and place orders beforehand. The user will reserve a table with their name, and can place an order for the food. This will allow the restaurant to start preparing the food before the reservation starts, leading to decreased waiting times for customers. The restaurants can use the API to manage the orders, and their inventory. It could also provide business analytics based on the sold food and cost of ingredients. These would be estimates, as the true amount of ingredients used will vary.
 
 ---
 
