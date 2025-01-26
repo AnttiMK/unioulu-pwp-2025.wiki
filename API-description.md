@@ -93,19 +93,19 @@ This section is important because it outlines the concepts that you will later i
 
 ![image](https://github.com/user-attachments/assets/48ba6e74-3553-4ef5-b255-b5b2a06020fe)
 
-The API allows users to reserve tables and place orders. Ordersystem database contains tables of tables, menu,  ingredients, users, orders, reservations.
+The API allows users to reserve tables and place orders. The order system database contains tables of tables, menu, ingredients, users, orders, reservations.
 
-tables have size, table id and availability.
+Tables have size, id and availability.
 
-menu contains a list of food items with menu_item_ids, names and descriptions, prices and ingredients.
+Menu contains a list of food items with ids, names and descriptions, prices and ingredients.
 
-Users have user ids, name, reservations made placed by the.
+Users have ids, name, and reservations made by them.
 
-ingredients have ingredient ids, names and the number available
+Ingredients have ids, names and the number available
 
-reservations have reservation_ids, number of people, date and time, duration and reservation submitter(user)
+Reservations have ids, number of people, date and time, duration and reservation submitter(user)
 
-Users make Reservations. Reservations are linked to a specific User (submitter) Each Order is placed by a User.
+Users make Reservations. Reservations are linked to a specific User (submitter). Each Order is placed by a User.
 Table is linked to the reservation id. Order contains Menu Items and Menu Items consist of Ingredients. When an Order is placed, the Ingredients required for the Menu Items are consumed. Table is linked to an Order.
 
 ---
