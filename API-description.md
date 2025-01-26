@@ -97,18 +97,18 @@ This section is important because it outlines the concepts that you will later i
 
 The API allows users to reserve tables and place orders. The order system database contains tables of tables, menu, ingredients, users, orders, reservations.
 
-Tables have size, id and availability.
+Tables have size, ID, and availability.
 
-Menu contains a list of food items with ids, names and descriptions, prices and ingredients.
+Menu contains a list of food items with IDs, names and descriptions, prices, and ingredients.
 
-Users have ids, name, and reservations made by them.
+Users have IDs, names, and reservations made by them.
 
-Ingredients have ids, names and the number available
+Ingredients have IDs, names, and the number available
 
-Reservations have ids, number of people, date and time, duration and reservation submitter(user)
+Reservations have IDs, number of people, date and time, duration, and reservation submitter(user)
 
 Users make Reservations. Reservations are linked to a specific User (submitter). Each Order is placed by a User.
-Table is linked to the reservation id. Order contains Menu Items and Menu Items consist of Ingredients. When an Order is placed, the Ingredients required for the Menu Items are consumed. Table is linked to an Order. Staff can see reservations, orders and the number of available ingredients.
+Table is linked to the reservation id. Order contains Menu Items and Menu Items consist of Ingredients. When an Order is placed, the Ingredients required for the Menu Items are consumed. Table is linked to an Order. Staff can see reservations, orders, and the number of available ingredients.
 
 The database is linked to some business logic of the restaurant that uses this API. Through HTTP requests and responses, the business logic can then be linked to clients, for both restaurant customers and staff. 
 
@@ -149,7 +149,7 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 ---
 
-The gloriafood API is used by 20,442 restaurants according to their website. It isn't used by any large chain, rather smaller individual restaurants. It provides online ordering and delivery, and order ahead with table reservations. The API is designed to be used with a smartphone on the restaurant side, and with a smartphone or browser on the customer side.
+The GloriaFood API is used by 20,442 restaurants, according to their website. It isn't used by any large chain, but rather by smaller individual restaurants. It provides online ordering and delivery, and order ahead with table reservations. The API is designed to be used with a smartphone on the restaurant side, and with a smartphone or browser on the customer side.
 
 [https://www.gloriafood.com/online-food-ordering-and-delivery-system](https://www.gloriafood.com/online-food-ordering-and-delivery-system)
 
