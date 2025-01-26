@@ -95,13 +95,20 @@ This section is important because it outlines the concepts that you will later i
 
 ![image](https://github.com/user-attachments/assets/48ba6e74-3553-4ef5-b255-b5b2a06020fe)
 
-Each Table has a certain number of available seats, Users can input the number of people and see the availability of tables based on where there is enough seats. Users can reserve the available tables and have enough seats available.
+The API allows users to reserve tables and place orders. Ordersystem database contains tables of tables, menu,  ingredients, users, orders, reservations.
 
-Staff members manage the Orders and Tables
+tables have size, table id and availability.
 
-Menu Items are dishes that can be ordered by the User, A Menu Item consists of Ingredients
+menu contains a list of food items with menu_item_ids, names and descriptions, prices and ingredients.
 
-Users can place orders from the list of Menu Items. The orders will automatically "consume" ingredients, and update the menu accordingly. If a certain ingredient runs out, the items that use it, will be removed from the menu. Orders are linked to Tables 
+Users have user ids, name, reservations made placed by the.
+
+ingredients have ingredient ids, names and the number available
+
+reservations have reservation_ids, number of people, date and time, duration and reservation submitter(user)
+
+Users make Reservations. Reservations are linked to a specific User (submitter) Each Order is placed by a User.
+Table is linked to the reservation id. Order contains Menu Items and Menu Items consist of Ingredients. When an Order is placed, the Ingredients required for the Menu Items are consumed. Table is linked to an Order.
 
 ---
 
