@@ -169,6 +169,6 @@ The GloriaFood API is used by 20,442 restaurants, according to their website. It
 |:------: |:----------:|:----------------:|
 |Writing|Eemeli|3h| 
 |Writing, Creating the Diagram|Markus|3h| 
-|||| 
+|Writing|Matias|3h| 
 |||| 
 |||| 
