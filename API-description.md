@@ -139,7 +139,7 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 :pencil2: *Write your text here*
 
-
+The gloriafood API is used by 20,442 restaurants according to their website. It isn't used by any large chain, rather smaller individual restaurants. It provides online ordering and delivery, and order ahead with table reservations. The API is designed to be used with a smartphone on the restaurant side, and with a smartphone or browser on the customer side.
 
 [https://www.gloriafood.com/online-food-ordering-and-delivery-system](https://www.gloriafood.com/online-food-ordering-and-delivery-system)
 
