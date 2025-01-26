@@ -99,6 +99,8 @@ Each Table has a certain number of available seats, Users can input the number o
 
 Staff members manage the Orders and Tables
 
+Menu Items are dishes that can be ordered by the User, A Menu Item consists of Ingredients
+
 Users can place orders from the list of Menu Items. The orders will automatically "consume" ingredients, and update the menu accordingly. If a certain ingredient runs out, the items that use it, will be removed from the menu. Orders are linked to Tables 
 
 ---
