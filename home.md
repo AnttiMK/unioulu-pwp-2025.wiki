@@ -1,7 +1,7 @@
 |**Programmable Web Project** <br/>   *Spring 2025*||
 |:--------------------------------------: |:----| 
-|**Group Number**|Burgir™ Restaurant Order Management System|                        
-|**Project title** |    |                       
+|**Group Number**||                        
+|**Project title** |Burgir™ Restaurant Order Management System|                       
 |Author 1 name|Antti Koponen|                 
 |Author 2 name|Eemeli Huotari|                
 |Author 3 name|Markus Teuhola|                   
