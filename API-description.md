@@ -95,8 +95,11 @@ This section is important because it outlines the concepts that you will later i
 
 ![image](https://github.com/user-attachments/assets/9f6e51ec-645a-4bdb-9dbf-aea0b909d099)
 
+Users can input the number of people and see the availability of tables based on where they fit. Users can reserve the tables that are available and has enough seats available.
 
-The orders will automatically "consume" ingredients, and update the menu accordingly. If a certain ingredient runs out, the items that use it, will be removed from the menu.
+Staff members manage the Orders and Tables
+
+Users can place orders from the list of Menu Items. The orders will automatically "consume" ingredients, and update the menu accordingly. If a certain ingredient runs out, the items that use it, will be removed from the menu.
 
 ---
 
