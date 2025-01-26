@@ -91,8 +91,6 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: *Write your text here and draw the diagram*
-
 ![image](https://github.com/user-attachments/assets/48ba6e74-3553-4ef5-b255-b5b2a06020fe)
 
 The API allows users to reserve tables and place orders. Ordersystem database contains tables of tables, menu,  ingredients, users, orders, reservations.
@@ -126,8 +124,6 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ---
 
-:pencil2: *Write your text here*
-
 Restaurant customers can use the API with, for example, a phone app to reserve tables, view the menu and place orders beforehand. The user will reserve a table with their name, and can place an order for the food. This will allow the restaurant to start preparing the food before the reservation starts, leading to decreased waiting times for customers. The restaurants can use the API to manage the orders, and their inventory. It could also provide business analytics based on the sold food and cost of ingredients. These would be estimates, as the true amount of ingredients used will vary.
 
 ---
@@ -148,8 +144,6 @@ The purpose of this task is to get more familiar with what an API is. This will 
 </details>
 
 ---
-
-:pencil2: *Write your text here*
 
 The gloriafood API is used by 20,442 restaurants according to their website. It isn't used by any large chain, rather smaller individual restaurants. It provides online ordering and delivery, and order ahead with table reservations. The API is designed to be used with a smartphone on the restaurant side, and with a smartphone or browser on the customer side.
 
