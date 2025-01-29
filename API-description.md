@@ -153,6 +153,8 @@ The GloriaFood API is used by 20,442 restaurants, according to their website. We
 
 [https://www.gloriafood.com/online-food-ordering-and-delivery-system](https://www.gloriafood.com/online-food-ordering-and-delivery-system)
 
+[https://docs.opentable.com/](https://docs.opentable.com/)
+
 ---
 
 ## Use of AI
