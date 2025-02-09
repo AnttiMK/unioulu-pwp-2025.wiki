@@ -139,8 +139,7 @@ Represents a reservation made by a user, with the time and duration and what tab
 |user|User|instance of User|the user who placed the reservation||ForeignKey|
 |table|Table|instance of Table|the table(s) that was reserved||ForeignKey|
 
-
-:pencil2: *Do not forget to include a diagram presenting the relations*
+![burgir_1](https://github.com/user-attachments/assets/0a5eae34-bf89-4476-aac0-38ab99173fac)
 
 ---
 
