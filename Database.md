@@ -87,7 +87,6 @@ User
 Table
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |min_people|int||minimum amount of people needed to reserve this table||| 
 |max_people|int||maximum number of seats at the table|||
 
@@ -102,8 +101,25 @@ MenuItem
 OrderItem
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|item|MenuItem|has to be instance of MenuItem|instance of MenuItem||ForeignKey|
+|item|MenuItem|instance of MenuItem|the item that was ordered||ForeignKey|
 |amount|int||number of items for an order|||
+
+Order
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|status|string|max length 64|status of the order, e.g. received, ready, etc.|||
+|user|User|instance of User|user who placed the order||ForeignKey|
+|order_items|[OrderItem]||ManyToManyField in Django, a list of the items on the order||ForeignKey|
+
+Reservation
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|number_of_people|int||number of people for the reservation|||
+|date_and_time|DateTime||The time for which the reservation is for|||
+|duration|int||how many hours the reservation lasts|||
+|user|User|instance of User|the user who placed the reservation||ForeignKey|
+|table|Table|instance of Table|the table(s) that was reserved||ForeignKey|
+
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
