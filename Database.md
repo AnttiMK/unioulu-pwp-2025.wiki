@@ -109,11 +109,12 @@ All the items on the menu that are available for purchase, with their prices and
 
 ### OrderItem
 
-Converting a MenuItem to an OrderItem, by adding the amount ordered. Could be implemented in some other, better way. Should probably have the orderId on it as well.
+Converting a MenuItem to an OrderItem, by adding the amount ordered.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |item|MenuItem|instance of MenuItem|the item that was ordered||ForeignKey|
+|order|Order|instance of Order|the order this item belongs to||ForeignKey|
 |amount|int||number of items for an order|||
 
 ### Order
