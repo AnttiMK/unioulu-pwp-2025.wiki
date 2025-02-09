@@ -134,7 +134,7 @@ Represents a reservation made by a user, with the time and duration and what tab
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |number_of_people|int||number of people for the reservation|||
 |date_and_time|DateTime||The time for which the reservation is for|||
-|duration|int||how many hours the reservation lasts|||
+|duration|Duration||how long the reservation lasts|||
 |user|User|instance of User|the user who placed the reservation||ForeignKey|
 |table|Table|instance of Table|the table(s) that was reserved||ForeignKey|
 
