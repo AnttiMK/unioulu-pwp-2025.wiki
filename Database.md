@@ -80,17 +80,20 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 All tables have a automatically generated id field, used as the primary key.
 
 User
+Table for the users, could include phone number and email.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |name|string|max length 64|username of a user|unique||
 
 Table
+Physical tables at the restaurant.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |min_people|int||minimum amount of people needed to reserve this table||| 
 |max_people|int||maximum number of seats at the table|||
 
 MenuItem
+All the items on the menu that are available for purchase, with their prices and descriptions.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |name|string|max length 64|the name of the item|unique||
@@ -99,12 +102,14 @@ MenuItem
 |price|float||price of the item|||
 
 OrderItem
+Converting a MenuItem to an OrderItem, by adding the amount ordered. Could be implemented in some other, better way. Should probably have the orderId on it as well.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |item|MenuItem|instance of MenuItem|the item that was ordered||ForeignKey|
 |amount|int||number of items for an order|||
 
 Order
+Represents one order, including the status, user who placed the order, and the items that were ordered.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |status|string|max length 64|status of the order, e.g. received, ready, etc.|||
@@ -112,6 +117,7 @@ Order
 |order_items|[OrderItem]||ManyToManyField in Django, a list of the items on the order||ForeignKey|
 
 Reservation
+Represents a reservation made by a user, with the time and duration and what table. Could include a order in the future.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |number_of_people|int||number of people for the reservation|||
