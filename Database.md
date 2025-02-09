@@ -125,7 +125,6 @@ Represents one order, including the status, user who placed the order, and the i
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |status|string|max length 64|status of the order, e.g. received, ready, etc.|||
 |user|User|instance of User|user who placed the order||ForeignKey|
-|order_items|[OrderItem]||ManyToManyField in Django, a list of the items on the order||ForeignKey|
 
 ### Reservation
 
