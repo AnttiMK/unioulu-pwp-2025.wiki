@@ -89,7 +89,7 @@ Table
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |min_people|int||minimum amount of people needed to reserve this table||| 
-|max_people|int|maximum number of seats at the table||||
+|max_people|int||maximum number of seats at the table|||
 
 MenuItem
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
