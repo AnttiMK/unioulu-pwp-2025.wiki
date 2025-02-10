@@ -115,7 +115,7 @@ Converting a MenuItem to an OrderItem, by adding the amount ordered.
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |item|MenuItem|instance of MenuItem|the item that was ordered||ForeignKey|
 |order|Order|instance of Order|the order this item belongs to||ForeignKey|
-|amount|int|> 1|number of items for an order|||
+|amount|int||number of items for an order|||
 
 ### Order
 
