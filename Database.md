@@ -190,6 +190,6 @@ Represents a reservation made by a user, with the time and duration and what tab
 |:------: |:----------:|:----------------:|
 |Studying Django, creating the Django project and the models for the database|Markus|12h| 
 |Bit of coding, writing the wiki|Matias|4h| 
-|||| 
+|Studying Django, planning|Eemeli|2h| 
 |||| 
 |||| 
