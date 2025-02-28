@@ -241,12 +241,15 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
 
+Matias:
+GitHub Copilot, used to create docstrings for implemented methods. With prompt: Write docstrings for all the implemented functions, just the function defintion line and docstring. Each in it's own codeblock.
+
 ---
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Studying Django, made serialize methods for each Model, Django Views and GET methods for resources.|Matias|10 h| 
 |||| 
 |||| 
 |||| 
