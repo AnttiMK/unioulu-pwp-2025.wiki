@@ -56,8 +56,19 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Users|users/|returns all users|GET|yes|
-|Resource Name 2       |              |                      |                      |             |
+|Users|users/|all users|GET|yes|
+|User|users/user/<user_identifier>/|1 user, with either the name or id|GET, POST, DELETE, PUT|partial|
+|Tables|tables/|all tables|GET|yes|
+|Menu|menu/|the whole menu|GET|yes|
+|Menu by type|menu/type/<menu_item_)type>/|all the menu items of that type|GET|yes|
+|Reservations|reservations/|all reservations|GET|yes|
+|Reservations by user|reservations/<user_name>/|all reservations made by that user|GET|yes|
+|Reservation by id|reservations/reservation/<reservation_id>/|GET, POST, DELETE, PUT|partial|
+|Reservation by relevance|reservations/<time_status>/|Upcoming, current, or past reservations|GET|no|
+|Orders|orders/|all orders|GET|yes|
+|Orders by user|orders/<user_name>/|all orders made by that user|GET|yes|
+|Order by id|orders/order/<order_id>/|GET, POST, DELETE, PUT|partial|
+
 
 ---
 
