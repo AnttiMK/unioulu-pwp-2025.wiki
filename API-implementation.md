@@ -63,11 +63,11 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |Menu by type|menu/type/<menu_item_)type>/|all the menu items of that type|GET|yes|
 |Reservations|reservations/|all reservations|GET|yes|
 |Reservations by user|reservations/<user_name>/|all reservations made by that user|GET|yes|
-|Reservation by id|reservations/reservation/<reservation_id>/|GET, POST, DELETE, PUT|partial|
+|Reservation by id|reservations/reservation/<reservation_id>/|the reservation with this id|GET, POST, DELETE, PUT|partial|
 |Reservation by relevance|reservations/<time_status>/|Upcoming, current, or past reservations|GET|no|
 |Orders|orders/|all orders|GET|yes|
 |Orders by user|orders/<user_name>/|all orders made by that user|GET|yes|
-|Order by id|orders/order/<order_id>/|GET, POST, DELETE, PUT|partial|
+|Order by id|orders/order/<order_id>/|the order with this id|GET, POST, DELETE, PUT|partial|
 
 
 ---
