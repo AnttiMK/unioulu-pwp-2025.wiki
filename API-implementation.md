@@ -56,16 +56,16 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource URL | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Users|users/ + create/ or delete/<_id>/|all users|GET, POST, DELETE|yes|
+|Users|users/ + create/ or delete/<user_id>/|all users|GET, POST, DELETE|yes|
 |User|users/user/<user_identifier>/|1 user, with either the name or id|GET|yes|
 |Tables|tables/|all tables|GET|yes|
 |Menu|menu/|the whole menu|GET|yes|
 |Menu by type|menu/type/<menu_item_type>/|all the menu items of that type|GET|yes|
-|Reservations|reservations/ + create/ or delete/<_id>/ or update/<_id>/|all reservations|GET, POST, PUT, DELETE|yes|
+|Reservations|reservations/ + create/ or update/<reservation_id>/ or delete/<reservation_id>/|all reservations|GET, POST, PUT, DELETE|yes|
 |Reservations by user|reservations/<user_name>/|all reservations made by that user|GET|yes|
 |Reservation by id|reservations/reservation/<reservation_id>/|the reservation with this id|GET|yes|
 |Reservation by relevance|reservations/<time_status>/|Upcoming, current, or past reservations|GET|yes|
-|Orders|orders/ + create/ or delete/<_id>/ or update/<_id>/|all orders|GET, POST, PUT, DELETE|yes|
+|Orders|orders/ + create/ or update/<order_id>/ or delete/<order_id>/|all orders|GET, POST, PUT, DELETE|yes|
 |Orders by user|orders/<user_name>/|all orders made by that user|GET|yes|
 |Order by id|orders/order/<order_id>/|the order with this id|GET|yes|
 
