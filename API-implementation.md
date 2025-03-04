@@ -262,7 +262,7 @@ GitHub Copilot, used to create docstrings for implemented methods. With prompt: 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Studying Django, serialize methods for each Model, Django Views and GET methods for resources.|Matias|13 h| 
+|Studying Django, serialize methods for each Model, Django Views and GET methods for resources, making tests.|Matias|13 h| 
 |POST, PUT and DELETE methods for resources|Eemeli|4 h| 
 |||| 
 |||| 
