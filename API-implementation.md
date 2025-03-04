@@ -263,7 +263,7 @@ GitHub Copilot, used to create docstrings for implemented methods. With prompt: 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Studying Django, serialize methods for each Model, Django Views and GET methods for resources, making tests.|Matias|12 h| 
-|POST, PUT and DELETE methods for resources|Eemeli|4 h| 
+|Implementing POST, PUT and DELETE methods for resources|Eemeli|8 h| 
 |||| 
 |||| 
 
