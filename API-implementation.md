@@ -166,6 +166,24 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 :pencil2: *Write your text here*
 
+Addressability:
+
+All resources form the endpoints in logical ways, and have logical and understandable IDs by which the resources can be searched.
+
+As of now, the API doesn't have versioning in it, making the addressability aspect slightly worse.
+
+Uniform interface:
+
+As can be seen from the table, every resource can be interacted with similar and consistent logic in the endpoints (first the name of the resource, and then the intended function, which can be possibly continued with a value, for example, "users/user/<user_identifier>/"). All paths use snake case.
+
+For all resources the GET method is used to receive resource items, POST to add new resource items, DELETE deletes them and UPDATE updates a resource item with new values.
+
+Statelessness:
+
+The server can process all request independently of the previous requests.
+
+The Admin panel of Django includes server-side state to some degree by default.
+
 ---
 
 ## Extras
@@ -264,7 +282,7 @@ GitHub Copilot, used to create docstrings for implemented methods. With prompt: 
 |:------: |:----------:|:----------------:|
 |Studying Django, serialize methods for each Model, Django Views and GET methods for resources, making tests, wiki.|Matias|12 h| 
 |Implementing POST, PUT and DELETE methods for resources|Eemeli|8 h| 
-|||| 
+|Creating the pre-population script, making unit tests|Markus|16 h| 
 |||| 
 
 
