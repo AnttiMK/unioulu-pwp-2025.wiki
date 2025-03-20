@@ -193,7 +193,7 @@ For all resources you must cover:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|URLs to uniform|Matias|2h| 
 |||| 
 |||| 
 |||| 
