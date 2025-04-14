@@ -195,6 +195,6 @@ For all resources you must cover:
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |URLs to uniform|Matias|2h| 
-|||| 
+|State diagram, resource relations|Eemeli|5h| 
 |||| 
 |||| 
