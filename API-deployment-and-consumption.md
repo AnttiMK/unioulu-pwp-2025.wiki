@@ -63,7 +63,7 @@ You must provide a description of the application. You must clarify which are th
 </details>
 
 ---
-:pencil2: *Write here your application description*
+The client is an app that allows the user to browse a restaurant's menu and log in to an account to make food orders or table reservations for the restaurant. The 
 
 ---
 
@@ -82,9 +82,21 @@ Provide a use case diagram of your application. For each case, specify which is 
 </details>
 
 ---
+To make the diagram, listing allowed operations makes the planning easier.
+List of allowed operations per type of user: (the allowed operations mostly accumulate)
 
+Without logging in as a customer:
+- Browse the menu of the restaurant (get menuitems)
 
-:pencil2: *Draw your diagram here including a discussion of use cases*
+Logging in as a customer:
+- Create or delete own account (post, delete users)
+- View, create, edit, cancel own reservations (get, post, put, delete reservations)
+- View or create own orders (get, post orders)
+(- Also choose items for own orders (post orderitems))
+
+Logging in as an admin (restaurant staff etc.):
+- View, edit, cancel any reservation (get, put, delete reservations)
+- Edit orders (change "status" accordingly) (put orders)
 
 ---
 
