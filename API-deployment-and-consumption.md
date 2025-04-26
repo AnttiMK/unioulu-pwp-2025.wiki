@@ -63,7 +63,7 @@ You must provide a description of the application. You must clarify which are th
 </details>
 
 ---
-The client is an app that allows the user to browse a restaurant's menu and log in to an account to make food orders or table reservations for the restaurant. The 
+The client is an app that allows the user to browse a restaurant's menu and log in to an account to make food orders or table reservations for the restaurant. A user would like to use this app because with it they can perform the mentioned operations...
 
 ---
 
@@ -92,7 +92,7 @@ Logging in as a customer:
 - Create or delete own account (post, delete users)
 - View, create, edit, cancel own reservations (get, post, put, delete reservations)
 - View or create own orders (get, post orders)
-(- Also choose items for own orders (post orderitems))
+- (Also choose items for own orders (post orderitems))
 
 Logging in as an admin (restaurant staff etc.):
 - View, edit, cancel any reservation (get, put, delete reservations)
