@@ -63,7 +63,7 @@ You must provide a description of the application. You must clarify which are th
 </details>
 
 ---
-The client is an app, which allows the user to browse a restaurant's menu and log in to an account to make food orders or table reservations for the restaurant. For the customer, the goals of the application are to be able to browse the menu as a guest, reserve tables at the restaurant, or order items from the menu. Menu can be browsed as a guest without logging in, but making reservations requires an account. The API could be a part of a larger system, where multiple restaurants can be accessed. Or a larger chain could use this. For a single restaurant, the API could be used to track orders easily.
+The client is an app, which allows the user to browse a restaurant's menu and log in to an account to make food orders or table reservations for the restaurant. The goals of the application are to provide the ability to browse the menu, reserve tables at the restaurant, or order items from the menu. The users can browse the menu as a guest without logging in, but making reservations and orders requires an account.
 
 ---
 
