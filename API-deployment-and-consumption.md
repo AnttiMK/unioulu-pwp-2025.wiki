@@ -63,7 +63,7 @@ You must provide a description of the application. You must clarify which are th
 </details>
 
 ---
-The client is an app that allows the user to browse a restaurant's menu and log in to an account to make food orders or table reservations for the restaurant. A user would like to use this app because with it they can perform the mentioned operations...
+The client is an app, which allows the user to browse a restaurant's menu and log in to an account to make food orders or table reservations for the restaurant. For the customer, the goals of the application are to be able to browse the menu as a guest, reserve tables at the restaurant, or order items from the menu. Menu can be browsed as a guest without logging in, but making reservations requires an account. The API could be a part of a larger system, where multiple restaurants can be accessed. Or a larger chain could use this. For a single restaurant, the API could be used to track orders easily.
 
 ---
 
@@ -86,17 +86,17 @@ To make the diagram, listing allowed operations makes the planning easier.
 List of allowed operations per type of user: (the allowed operations mostly accumulate)
 
 Without logging in as a customer:
-- Browse the menu of the restaurant (get menuitems)
+- Browse the menu of the restaurant (GET menuitems)
 
 Logging in as a customer:
-- Create or delete own account (post, delete users)
-- View, create, edit, cancel own reservations (get, post, put, delete reservations)
-- View or create own orders (get, post orders)
-- (Also choose items for own orders (post orderitems))
+- View, create and delete own account (POST, GET, DELETE users/<id>)
+- View, create, edit and cancel own reservations (GET, POST, PUT, DELETE reservations)
+- View or create own orders (GET, POST orders)
+- (Also choose items for own orders (POST orderitems))
 
 Logging in as an admin (restaurant staff etc.):
-- View, edit, cancel any reservation (get, put, delete reservations)
-- Edit orders (change "status" accordingly) (put orders)
+- View, edit, cancel any reservation (GET, PUT, DELETE reservations)
+- Edit orders (change "status" accordingly) (PUT orders)
 
 ---
 
@@ -281,6 +281,8 @@ You must provide an architecture diagram of the system ready for production depl
 
 :pencil2: *Add your diagram here*
 
+The API is deployed to CSC Rahti as a docker container.
+
 ---
 
 ### Tools description
@@ -349,7 +351,7 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Wiki updates|Matias|0.5 h| 
 |||| 
 |||| 
 |||| 
