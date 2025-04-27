@@ -57,17 +57,17 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |  Resource name       | Resource URL | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
 |Users|users/|Get all users, add new|GET, POST|yes|
-|User|users/user/<user_identifier>/|1 user, with either the name or id|GET, DELETE|yes|
+|User|users/<user_identifier>/|1 user, with either the name or id|GET, DELETE|yes|
 |Tables|tables/|all tables|GET|yes|
 |Menu|menu/|the whole menu|GET|yes|
 |Menu by type|menu/type/<menu_item_type>/|all the menu items of that type|GET|yes|
 |Reservations|reservations/|get all reservations, add new|GET, POST|yes|
 |Reservations by user|reservations/<user_name>/|all reservations made by that user|GET|yes|
-|Reservation by id|reservations/reservation/<reservation_id>/|the reservation with this id|GET, PUT, DELETE|yes|
+|Reservation by id|reservations/<reservation_id>/|the reservation with this id|GET, PUT, DELETE|yes|
 |Reservation by relevance|reservations/<time_status>/|Upcoming, current, or past reservations|GET|yes|
 |Orders|orders/|all orders|GET, POST|yes|
 |Orders by user|orders/<user_name>/|all orders made by that user|GET|yes|
-|Order by id|orders/order/<order_id>/|the order with this id|GET, PUT, DELETE|yes|
+|Order by id|orders/<order_id>/|the order with this id|GET, PUT, DELETE|yes|
 
 
 ---
@@ -145,7 +145,7 @@ In this section it is your responsibility that your API handles requests correct
 ---
 :pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on which are the main errors you have solved thanks to the functional tests.*
 
-Not necessary errors, but missing checks, most notable being the ability to create reservations in the past. There were also a few invalid value checks missing.
+Not necessary errors, but missing validations, most notably, it was possible to create reservations in the past. There were also a few invalid value checks missing.
 
 ---
 
@@ -174,9 +174,9 @@ As of now, the API doesn't have versioning in it, making the addressability aspe
 
 Uniform interface:
 
-As can be seen from the table, every resource can be interacted with similar and consistent logic in the endpoints (first the name of the resource, and then the intended function, which can be possibly continued with a value, for example, "users/user/<user_identifier>/"). All paths use snake case.
+As can be seen from the table, every resource can be interacted with similar and consistent logic in the endpoints (first the name of the resource, and then the intended function, which can be possibly continued with a value, for example, "users/<user_identifier>/"). All paths use snake case.
 
-For all resources the GET method is used to receive resource items, POST to add new resource items, DELETE deletes them and UPDATE updates a resource item with new values.
+For all resources the GET method is used to receive resource items, POST to add new resource items, DELETE deletes them and PUT updates a resource item with new values.
 
 Statelessness:
 
@@ -273,7 +273,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
 
 Matias:
-GitHub Copilot, used to create docstrings for implemented methods. With prompt: "Write docstrings for all the implemented functions, just the function defintion line and docstring. Each in it's own codeblock."
+GitHub Copilot, used to create docstrings for implemented methods. With prompt: "Write docstrings for all the implemented functions, just the function definition line and docstring. Each in it's own codeblock."
 
 ---
 
