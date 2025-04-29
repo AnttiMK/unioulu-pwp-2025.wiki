@@ -352,7 +352,7 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Wiki updates|Matias|0.5 h| 
-|||| 
+|Rest framework and rahti deployment/configuration for api and client|Eemeli|12h| 
 |||| 
 |||| 
 |||| 
