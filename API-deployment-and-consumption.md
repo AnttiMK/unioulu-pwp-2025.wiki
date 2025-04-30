@@ -281,7 +281,9 @@ You must provide an architecture diagram of the system ready for production depl
 
 :pencil2: *Add your diagram here*
 
-The API is deployed to CSC Rahti as a docker container.
+The API is deployed to CSC Rahti as a docker container. The HTML client is served with Django's static file system. The API runs inside the docker container using gunicorn on port 8080.
+
+![deployment drawio](https://github.com/user-attachments/assets/55b8131c-ce05-4fbe-b9f7-c613386a9c2c)
 
 ---
 
