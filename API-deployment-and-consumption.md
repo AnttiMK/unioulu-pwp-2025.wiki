@@ -175,86 +175,6 @@ Draw the screen workflow of your client (which are the possible screens that you
 ---
 
 
-# Auxiliary Service
-
-Please, note that if you are deploying your WEB API as instructed in Exercise 3, you do not need to complete this task. 
-
-
-## Service description
-### Overview
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
-</summary>
-
-<bloquote>
-You must provide a description of the service. You must clarify which are the goals of the service and how it interacts with your API (and possibly the client). The service can be autonomous entity that does some automated work on the API (data cleaning, calculating composites etc.), or it can be commanded from the client interface to perform heavier tasks that would clog the API server itself (statistics generation, recommendation algorithms etc.). 
-
-
-</bloquote>
-
-</details>
-
----
-
-:pencil2: *Write your description here*
-
----
-
-### Functional requirements
-
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
-</summary>
-
-<bloquote>
-Provide a diagram that shows how the service communicates with other parts in the ecosystem.
-
-</bloquote>
-
-</details>
-
----
-
-:pencil2: *Put your diagram here*
-
----
-## Auxiliary service implementation
-
-<details>
-<summary>
-:computer:&nbsp;&nbsp;&nbsp;&nbsp; <strong>TODO: SOFTWARE TO DELIVER IN THIS SECTION</strong>
-</summary>
-
-<bloquote>
-<strong>The code repository must contain: </strong>
-<ol>
-	<li>The source code for the auxiliary service.&nbsp;</li>
-	<li>External libraries. You can also report them in the <a href="doc/README.md">README.md</a> if the libraries are very big or need to be installed.</li>
-	<li>The code for testing the service (if it exists).</li>
-	<li>We recommend to include a set of scripts to run your service and tests (if they exist).</li>
-	<li>A <a href="doc/README.md">README.md</a> file containing:
-		<ul>
-			<li>Dependencies (external libraries)</li>
-			<li>How to setup/install the service</li>
-			<li>How to configure and run the service</li>
-			<li>How to run the different tests of your service (if you have implemented unit testing)</li>
-		</ul>
-	</li>
-</ol>
-<strong>NOTE: Your code MUST be clearly documented. </strong>For each public method/function you must provide: a short description of the method, input parameters, output parameters, exceptions (when the application can fail and how to handle such fail). Check Exercise 4 for examples on how to document the code.
-<strong> Should be clear which is the code you have implemented yourself and which is the code that you have borrowed from other sources.</strong>
-</bloquote>
-
-</details>
-
----
-
-:pencil2: *Do not need to write anything here. Implement your service*
-
----
-
 # Web API production deployment
 
 **NOTE: This section might have significant changes along the course, please stay tunned to possible modifications. They will be discussed in Discord / Lovelace**
@@ -283,7 +203,7 @@ You must provide an architecture diagram of the system ready for production depl
 
 The API is deployed to CSC Rahti as a docker container. The HTML client is served with Django's static file system. The API runs inside the docker container using gunicorn on port 8080.
 
-![deployment drawio](https://github.com/user-attachments/assets/55b8131c-ce05-4fbe-b9f7-c613386a9c2c)
+![deployment drawio(1)](https://github.com/user-attachments/assets/d1789e4c-12ab-4518-8772-c1db754f214c)
 
 ---
 
@@ -302,9 +222,10 @@ List all components you are using and a description of the role and functionalit
 </details>
 
 ---
-
-:pencil2: *Add your text here*
-
+- Our first component is the API itself, and it's the key functionality of the system. It's running with gunicorn.
+- The client is served as static HTML using Django. The client could have been deployed as a separate docker container, or it could be run locally on the user's computer. As it is quite simple, it doesn't need to be separate.
+- Our database is SQLite, so it runs in the same container as the API. Here we could have used something more advanced, like PostgreSQL, to make it easier to handle write permissions in Rahti.
+- We are using CSC Rahti, so it handles all the networking and container management. Docker is used for easy deployment to Rahti, but we could have setup a VM and deploy the API using nginx without containers. Doing this would have made it easier to get the required permissions to write to the DB, as we would have more control.
 ---
 
 ## Deployment
@@ -353,7 +274,7 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Wiki updates|Matias|0.5 h| 
+|Wiki, making the diagrams|Matias|1.5 h| 
 |Rest framework and rahti deployment/configuration for api and client|Eemeli|12h| 
 |||| 
 |||| 
