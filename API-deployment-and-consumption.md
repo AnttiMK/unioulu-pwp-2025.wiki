@@ -97,6 +97,10 @@ Logging in as a customer:
 Logging in as an admin (restaurant staff etc.):
 - View, edit, cancel any reservation (GET, PUT, DELETE reservations)
 - Edit orders (change "status" accordingly) (PUT orders)
+- Add menu-items: POST DELETE api/menu-items/
+- Edit table list POST DELETE api/tables/
+
+
 
 ---
 
@@ -173,14 +177,18 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 :pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
 
+Logged in User viewing the menu
+
+![image](https://github.com/user-attachments/assets/9f03f3df-c148-48b0-ab57-0299b94b3fa5)
+
+Logged in User making a new order
+
+![image](https://github.com/user-attachments/assets/b41d8847-b213-4c55-8b06-b0cdb5a7dd94)
+
 ---
 
 
 # Web API production deployment
-
-**NOTE: This section might have significant changes along the course, please stay tunned to possible modifications. They will be discussed in Discord / Lovelace**
-
-Please, note that if you are creating an auxiliary service, you do not need to complete this task. 
 
 
 ## Deployment architecture
@@ -202,9 +210,9 @@ You must provide an architecture diagram of the system ready for production depl
 
 :pencil2: *Add your diagram here*
 
-The API is deployed to CSC Rahti as a docker container. The HTML client is served with Django's static file system. The API runs inside the docker container using gunicorn on port 8080.
+The API is deployed to CSC Rahti as a docker container. The client is deployed as a separate Docker container. The API runs inside the docker container using gunicorn on port 8080.
 
-![deployemnt drawio](https://github.com/user-attachments/assets/389c18bb-4ce5-4cbd-9477-a11280c8f74e)
+![image](https://github.com/user-attachments/assets/e3e0befb-f514-4d39-b39e-7a266c80d727)
 
 ---
 
@@ -224,7 +232,7 @@ List all components you are using and a description of the role and functionalit
 
 ---
 - Our first component is the API itself, and it's the key functionality of the system. It's running with gunicorn.
-- The client is served as static HTML using Django. The client could have been deployed as a separate docker container, or it could be run locally on the user's computer. As it is quite simple, it doesn't need to be separate.
+- The client is deployed in a separate Docker container. Alternatively it could be run locally on the user's computer. The client is made with Vite + React, using TypeScript. Any other web framework would have worked as well.
 - Our database is SQLite, so it runs in the same container as the API. Here we could have used something more advanced, like PostgreSQL, to make it easier to handle write permissions in Rahti.
 - We are using CSC Rahti, so it handles all the networking and container management. Docker is used for easy deployment to Rahti, but we could have setup a VM and deploy the API using nginx without containers. Doing this would have made it easier to get the required permissions to write to the DB, as we would have more control.
 ---
