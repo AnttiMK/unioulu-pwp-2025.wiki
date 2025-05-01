@@ -100,7 +100,7 @@ Logging in as an admin (restaurant staff etc.):
 - Add menu-items: POST DELETE api/menu-items/
 - Edit table list POST DELETE api/tables/
 
-
+![image](https://github.com/user-attachments/assets/26038fbe-a0f2-4c31-b574-d87a70a599b9)
 
 ---
 
