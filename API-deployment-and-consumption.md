@@ -90,9 +90,10 @@ Without logging in as a customer:
 
 Logging in as a customer:
 - View, create and delete own account (POST, GET, DELETE users/<id>)
-- View, create, edit and cancel own reservations (GET, POST, PUT, DELETE reservations)
 - View or create own orders (GET, POST orders)
-- (Also choose items for own orders (POST orderitems))
+- Also choose items for own orders (POST orderitems)
+- Create a reservation (POST reservations)
+- (View, edit and cancel own reservations (GET, PUT, DELETE reservations))
 
 Logging in as an admin (restaurant staff etc.):
 - View, edit, cancel any reservation (GET, PUT, DELETE reservations)
