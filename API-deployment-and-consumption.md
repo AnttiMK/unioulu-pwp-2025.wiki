@@ -104,7 +104,6 @@ Logging in as an admin (restaurant staff etc.):
 
 ---
 
-
 ## Client design
 ### GUI layout
 
@@ -120,9 +119,7 @@ Draw a diagram of the client layout. Students can use any software they want to 
 </details>
 
 ---
-
-:pencil2: *Add your diagrams here*
-
+![1746452530283](https://github.com/user-attachments/assets/db7fc5c9-b985-4b0d-93c0-0475e07b7aee)
 ---
 
 ### Screen workflow
