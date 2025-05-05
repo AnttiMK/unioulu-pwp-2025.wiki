@@ -57,19 +57,15 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |  Resource name       | Resource URL | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
 |Users|users/|Get all users, add new|GET, POST|yes|
-|User|users/<user_identifier>/|1 user, with either the name or id|GET, DELETE|yes|
+|User|users/<user_identifier>/|1 user, with ID|GET, DELETE|yes|
 |Tables|tables/|all tables|GET|yes|
 |Menu|menu/|the whole menu|GET|yes|
-|Menu by type|menu/type/<menu_item_type>/|all the menu items of that type|GET|yes|
 |Reservations|reservations/|get all reservations, add new|GET, POST|yes|
-|Reservations by user|reservations/<user_name>/|all reservations made by that user|GET|yes|
+|Reservations by user|users/<user_id>/reservations/|all reservations made by that user|GET|yes|
 |Reservation by id|reservations/<reservation_id>/|the reservation with this id|GET, PUT, DELETE|yes|
-|Reservation by relevance|reservations/<time_status>/|Upcoming, current, or past reservations|GET|yes|
 |Orders|orders/|all orders|GET, POST|yes|
-|Orders by user|orders/<user_name>/|all orders made by that user|GET|yes|
+|Orders by user|users/<user_id>/orders/|all orders made by that user|GET|yes|
 |Order by id|orders/<order_id>/|the order with this id|GET, PUT, DELETE|yes|
-
-
 ---
 
 ## Basic implementation
