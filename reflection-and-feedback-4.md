@@ -77,7 +77,7 @@ Discuss in this section the things that you would have done differently if you s
 </details>
 
 ---
-Research and plan the used technologies more carefully, we could have used django rest framework from the beginning, and use a better DB.
+Research and plan the used technologies more carefully, we could have used django rest framework from the beginning, and use a better DB to avoid trouble during deployment.
 ---
 
 ## Comments about the project
