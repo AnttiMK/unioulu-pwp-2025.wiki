@@ -58,8 +58,8 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
 |Users|users/|Get all users, add new|GET, POST|yes|
 |User|users/<user_identifier>/|1 user, with ID|GET, DELETE|yes|
-|Tables|tables/|all tables|GET|yes|
-|Menu|menu/|the whole menu|GET|yes|
+|Tables|tables/|all tables, add new|GET, POST|yes|
+|Menu|menu/|the whole menu, add new|GET, POST|yes|
 |Reservations|reservations/|get all reservations, add new|GET, POST|yes|
 |Reservations by user|users/<user_id>/reservations/|all reservations made by that user|GET|yes|
 |Reservation by id|reservations/<reservation_id>/|the reservation with this id|GET, PUT, DELETE|yes|
