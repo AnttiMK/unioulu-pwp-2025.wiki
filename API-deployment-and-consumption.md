@@ -98,8 +98,8 @@ Logging in as a customer:
 Logging in as an admin (restaurant staff etc.):
 - View, edit, cancel any reservation (GET, PUT, DELETE reservations)
 - Edit orders (change "status" accordingly) (PUT orders)
-- Add menu-items: POST DELETE api/menu-items/
-- Edit table list POST DELETE api/tables/
+- Add/edit menu-items: POST PUT DELETE api/menu-items/
+- View and edit table list GET POST PUT DELETE api/tables/
 
 ![image](https://github.com/user-attachments/assets/26038fbe-a0f2-4c31-b574-d87a70a599b9)
 
@@ -276,13 +276,15 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
 
+
+- Markus: I used ChatGPT for coming up a solution for browsing through the resource pages of the API, as the resources are paginated due to using Django REST framework and a single GET request would only return five at a time. Also, GitHub Copilot in Visual Studio Code suggested the docstrings for most of the used functions.
 ---
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Wiki, making the diagrams|Matias|3.5 h| 
-|Rest framework and rahti deployment/configuration for api and client|Eemeli|16h| 
-|Developing the client, studying React and TypeScript|Markus|16h| 
+|Rest framework and Rahti deployment/configuration for API and client|Eemeli|16h| 
+|Developing the client, studying React and TypeScript|Markus|20h| 
 |||| 
 |||| 
