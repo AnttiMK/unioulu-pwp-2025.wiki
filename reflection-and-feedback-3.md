@@ -45,9 +45,7 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 ## Student name
 ---
 
-
-
-:pencil2: *Write the name of the student that wrote this section*
+:pencil2: Markus Teuhola
 
 ---
 ## Future Work
@@ -62,12 +60,9 @@ Explain how you would improve your RESTful API and your client application. Try 
 </bloquote>
 
 </details>
-
 ---
 
-
-
-:pencil2: *Write here your text*
+:pencil2: The most critical improvement would be to introduce proper authentication to both API and client side, as if someone would use them in their current state especially for money transactions, theft would be inevitable. After this, adding options for the food to be either picked up or delivered would increase the number of users due to better availability. For example if there was a food delivery API, our project could utilize it. We could also introduce some per-account points/credits system where performing purchases increases the account's balance, which could increase the number of users even further due to being a "long-time commitment".
 
 ---
 
@@ -86,8 +81,7 @@ Discuss in this section the things that you would have done differently if you s
 
 ---
 
-
-:pencil2: *Write here your text*
+:pencil2: With my current knowledge, I would've studied Django and especially the REST framework better before, as it's a very useful tool that was taken in to use way too late, both in getting to use the provided useful features and having to edit quite a lot of stuff, especially the unit tests, so that everything would work like it did before.
 
 ---
 
@@ -108,7 +102,9 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: *The easiest part was implementing the database, as using Django made it quite easy due to Django supporting automatic IDs and creating resources automatically from the database models. The admin panel of Django made it easy to view, add, edit or delete database items and test if the validations work properly.
+
+The most difficult parts were first ideating the project and finding what kind of a project would be useful to produce for a course like this. The second difficult thing was implementing the client, as there were quite a lot of things to consider, for example how would we show our log-in options without having a proper authentication system, and how to make the client look and function like it could be an actual restaurant app*
 
 ---
 
@@ -128,7 +124,9 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: I liked the course, and it made me quite interested in API-related stuff. The exercises were mostly great, the only gripe with the latest of them, mostly CSC related, was that things had to be requested instead of just being able to work on the exercises immediately. 
+
+Flask was a good introductory tool, and it was good that using others, like Django, was allowed. Regarding this, maybe our own mistake though, was that hypermedia isn't supported in Django similarly as with Flask. 
 
 ---
 
@@ -143,8 +141,9 @@ Make sincere comments about the course. How this course could be improved? What 
 ## Resources allocation
 |**Task** |**Estimated time**|
 |:------: |:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Deliverable 1, Writing, Creating the Diagram|3h|| 
+|Deliverable 2, Studying Django, creating the Django project and the models for the database|12h|| 
+|Deliverable 3, Creating the pre-population script, making unit tests|16h|| 
+|Deliverable 5, Developing the client, studying React and TypeScript|20h||
+|Making fixes to previous sections|5h||
+|Writing this page|0.5h|| 
