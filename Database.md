@@ -103,7 +103,7 @@ All the items on the menu that are available for purchase, with their prices and
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |name|string|max length 64|the name of the item|unique||
-|description|string|max length 64|description of the menu item|unique||
+|description|string|max length 255|description of the menu item|unique||
 |type|string|max length 20|The type of the item|default: main course||
 |price|float||price of the item|||
 
@@ -132,7 +132,7 @@ Represents a reservation made by a user, with the time and duration and what tab
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|number_of_people|int||number of people for the reservation|||
+|number_of_people|int|min value 1|number of people for the reservation|||
 |date_and_time|DateTime||The time for which the reservation is for|||
 |duration|Duration||how long the reservation lasts|||
 |user|User|instance of User|the user who placed the reservation||ForeignKey|
