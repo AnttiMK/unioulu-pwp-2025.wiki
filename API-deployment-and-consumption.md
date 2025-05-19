@@ -96,12 +96,12 @@ Logging in as a customer:
 - (View, edit and cancel own reservations (GET, PUT, DELETE reservations))
 
 Logging in as an admin (restaurant staff etc.):
-- View, edit, cancel any reservation (GET, PUT, DELETE reservations)
+- View all reservation (GET reservations)
 - Edit orders (change "status" accordingly) (PUT orders)
 - Add/edit menu-items: POST PUT DELETE api/menu-items/
 - View and edit table list GET POST PUT DELETE api/tables/
 
-![image](https://github.com/user-attachments/assets/26038fbe-a0f2-4c31-b574-d87a70a599b9)
+![useCase drawio](https://github.com/user-attachments/assets/f7ee4193-25d7-4069-8f09-8fa457bde810)
 
 ---
 
@@ -132,15 +132,18 @@ Draw a diagram of the client layout. Students can use any software they want to 
 
 <bloquote>
 Draw the screen workflow of your client (which are the possible screens that you can access from one specific screen?)
-
 </bloquote>
 
 </details>
 
----
-![image](https://github.com/user-attachments/assets/2dbdd9e1-2bd0-49a6-b659-636a8da55f4b)
+![screenFlow drawio](https://github.com/user-attachments/assets/2709bdd1-872b-4244-a6c7-601487762bbd)
 
-![image](https://github.com/user-attachments/assets/31fa3757-c41b-4d28-9bef-74576cd152b8)
+![screenFlowUser drawio](https://github.com/user-attachments/assets/82f32e77-91c2-4350-a8eb-1c87adba9cb7)
+
+![screenFlowAdmin drawio](https://github.com/user-attachments/assets/2c76ccc9-eaf6-4891-bf2c-0c5910f4265a)
+
+---
+
 
 ## Client implementation
 
@@ -182,6 +185,10 @@ Logged in User viewing the menu
 Logged in User making a new order
 
 ![image](https://github.com/user-attachments/assets/b41d8847-b213-4c55-8b06-b0cdb5a7dd94)
+
+Main admin panel
+
+![image](https://github.com/user-attachments/assets/c6a93ce4-67b4-4a58-80fb-28cbf9cd5a14)
 
 ---
 
