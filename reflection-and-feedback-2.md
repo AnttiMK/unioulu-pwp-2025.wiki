@@ -42,12 +42,12 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 
 # Analysis and reflection
 
-## Eemeli Huotari
+## Student name
 ---
 
 
 
-:pencil2: *Write the name of the student that wrote this section*
+Eemeli Huotari
 
 ---
 ## Future Work
