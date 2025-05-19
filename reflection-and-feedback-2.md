@@ -42,7 +42,7 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 
 # Analysis and reflection
 
-## Student name
+## Eemeli Huotari
 ---
 
 
@@ -57,7 +57,7 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 </summary>
 
 <bloquote>
-Explain how you would improve your RESTful API and your client application. Try to develop the ideas, and explain why each improvement is needed
+Explain how you would improve your RESTful API and your client application. Try to develop the ideas, and explain why each improvement is needed. 
 
 </bloquote>
 
@@ -66,8 +66,8 @@ Explain how you would improve your RESTful API and your client application. Try 
 ---
 
 
+I would improve the error handling and maybe go through input handling again just to make sure everything works as intended. Maybe making the tests as we developed would have been more efficient. Use PostgreSQL as database and some testing for the clients UI.
 
-:pencil2: *Write here your text*
 
 ---
 
@@ -87,7 +87,8 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-:pencil2: *Write here your text*
+Maybe collaborate more and try to discuss the specifics before jumping into developing, and work more as a group. And a clear coordination would have helped as it is more efficient if everyone has a dedicated section or task to work on.
+I would use PostgreSQL instead of sqlite.
 
 ---
 
@@ -100,8 +101,7 @@ Discuss in this section the things that you would have done differently if you s
 </summary>
 
 <bloquote>
-Comment where you encountered the main difficulties while doing your project work. Discuss about the easiest/most difficult parts of the project. Provide convincing statements.
-
+For me atleast I felt deployment was hard as we used Sqlite database which caused issues when containerized as it needed read/write access to file which the rahti2 container refused to give. Volumemounts were a huge help here but the functionality still has some flaws.
 </bloquote>
 
 </details>
@@ -128,7 +128,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+This course was nice as I liked the project and the exercises made it easier to understand certain parts of the project.
 
 ---
 
@@ -136,14 +136,14 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+for this exercise no AI was used
 
 ---
 
 ## Resources allocation
 |**Task** |**Estimated time**|
 |:------: |:----------------:|
-|||| 
+|Writing|20 minutes|| 
 |||| 
 |||| 
 |||| 
