@@ -195,6 +195,10 @@ Main admin panel
 
 ![image](https://github.com/user-attachments/assets/c6a93ce4-67b4-4a58-80fb-28cbf9cd5a14)
 
+Admin editing an order status
+
+![image](https://github.com/user-attachments/assets/59fd3568-228e-4c5c-a052-7c1829967e8c)
+
 ---
 
 
