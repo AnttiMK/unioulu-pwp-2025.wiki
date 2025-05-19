@@ -44,7 +44,9 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 
 ## Student name
 ---
+
 Matias Paavilainen
+
 ---
 ## Future Work
 <details>
@@ -60,7 +62,9 @@ Explain how you would improve your RESTful API and your client application. Try 
 </details>
 
 ---
+
 For the client, it needs to support all the features of the API. The API could implement inventory management based on the orders, so it automatically consumes ingredients. Delivery functionality for orders. Payment systems and proper authentication would be needed if actually used.
+
 ---
 
 ## Lessons learnt
@@ -77,7 +81,9 @@ Discuss in this section the things that you would have done differently if you s
 </details>
 
 ---
-Research and plan the used technologies more carefully, we could have used django rest framework from the beginning, and use a better DB to avoid trouble during deployment.
+
+Research and plan the used technologies more carefully, we could have used Django rest framework from the beginning, and use a better DB to avoid trouble during deployment.
+
 ---
 
 ## Comments about the project
@@ -94,7 +100,9 @@ Comment where you encountered the main difficulties while doing your project wor
 </details>
 
 ---
+
 I had difficulties with doing the GET method for past, current and future reservations. Getting it work properly took some time. It was mainly because of my unfamiliarity with Django, and its DB query comparison system. Making the Django data models was quite easy and straight forward.
+
 ---
 
 ## Comments about the course
@@ -112,7 +120,9 @@ Make sincere comments about the course. How this course could be improved? What 
 </details>
 
 ---
-Some of the exercises were quite annoying, specifically when CSC was involved. It just felt like an unnecessary complication, but it's important to know how to use them.
+
+Some of the exercises were quite annoying, specifically when CSC was involved. It just felt like an unnecessary complication, but it's important to know how to use it and actually deploy programs.
+
 ---
 
 ## Use of AI
