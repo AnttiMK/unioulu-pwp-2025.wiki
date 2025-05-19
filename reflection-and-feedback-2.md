@@ -143,8 +143,9 @@ for this exercise no AI was used
 ## Resources allocation
 |**Task** |**Estimated time**|
 |:------: |:----------------:|
-|Writing|20 minutes|| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Writing|20 minutes|
+|Dl1 Writing|3h|
+|DL2 Studying Django, planning|2h|
+|Dl3 Implementing POST, PUT and DELETE methods for resources|8h|
+|DL4 State diagram, resource relations|5h|
+|Dl5 Rest framework and Rahti deployment/configuration for API and client|16h|
