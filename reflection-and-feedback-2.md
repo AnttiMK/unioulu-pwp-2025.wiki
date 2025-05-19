@@ -101,14 +101,14 @@ I would use PostgreSQL instead of sqlite.
 </summary>
 
 <bloquote>
-For me atleast I felt deployment was hard as we used Sqlite database which caused issues when containerized as it needed read/write access to file which the rahti2 container refused to give. Volumemounts were a huge help here but the functionality still has some flaws.
+For me atleast the deployment was hard as we used Sqlite database which caused issues when containerized as it needed read/write access to file which the rahti2 container refused to give. Volumemounts were a huge help here but the functionality still has some flaws.
 </bloquote>
 
 </details>
 
 ---
 
-:pencil2: *Write here your text*
+The project was nice but doing this as a group felt a little off as it was hard to coordinate before hand as we didn't have a clear idea what to do.
 
 ---
 
