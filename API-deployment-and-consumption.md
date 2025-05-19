@@ -63,7 +63,9 @@ You must provide a description of the application. You must clarify which are th
 </details>
 
 ---
-The client is an app, which allows the user to browse a restaurant's menu and log in to an account to make food orders or table reservations for the restaurant. The goals of the application are to provide the ability to browse the menu, reserve tables at the restaurant, or order items from the menu. The users can browse the menu as a guest without logging in, but making reservations and orders requires an account.
+The client is an app, which allows the users to browse a restaurant's menu and log in to an account to make food orders or table reservations for the restaurant. The goals of the application are to provide the ability to browse the menu, reserve tables at the restaurant, or order items from the menu for a customer. The users can browse the menu as a guest without logging in, but making reservations and orders requires making an account. The API provides all the functionality listed above. The app features a clean aesthetic and a intuitive user interface, making it desirable for the users.
+
+It also allows the restaurant staff to manage the website and keep track of orders and reservations. The app provides the ability to view all reservations, view all orders and update their status accordingly, and add new tables and modify existing ones. The staff can also modify the menu, by adding new, modifying and deleting items. The app provides a simple and efficient way to track orders and reservations, as well as making changes to the menu in real time, making it useful to restaurant staff.
 
 ---
 
@@ -87,19 +89,20 @@ List of allowed operations per type of user: (the allowed operations mostly accu
 
 Without logging in as a customer:
 - Browse the menu of the restaurant (GET menuitems)
+- Create an account and log in (POST users)
 
 Logging in as a customer:
-- View, create and delete own account (POST, GET, DELETE users/<id>)
+- View and delete own account (GET, DELETE users/<id>)
 - View or create own orders (GET, POST orders)
 - Also choose items for own orders (POST orderitems)
 - Create a reservation (POST reservations)
-- (View, edit and cancel own reservations (GET, PUT, DELETE reservations))
+- View, edit and cancel own reservations (GET, PUT, DELETE reservations)?
 
 Logging in as an admin (restaurant staff etc.):
 - View all reservation (GET reservations)
-- Edit orders (change "status" accordingly) (PUT orders)
-- Add/edit menu-items: POST PUT DELETE api/menu-items/
-- View and edit table list GET POST PUT DELETE api/tables/
+- Edit orders, by changing "status" accordingly (PUT orders)
+- Add/edit menu-items (POST, PUT, DELETE menu-items)
+- View and edit table list (GET, POST, PUT, DELETE tables)
 
 ![useCase drawio](https://github.com/user-attachments/assets/f7ee4193-25d7-4069-8f09-8fa457bde810)
 
@@ -120,6 +123,8 @@ Draw a diagram of the client layout. Students can use any software they want to 
 </details>
 
 ---
+Hand drawn plans for the client. There was no need for a more complex plan, so hand drawing was the most efficient method.
+
 ![1746452530283](https://github.com/user-attachments/assets/db7fc5c9-b985-4b0d-93c0-0475e07b7aee)
 ---
 
@@ -215,7 +220,7 @@ You must provide an architecture diagram of the system ready for production depl
 
 :pencil2: *Add your diagram here*
 
-The API is deployed to CSC Rahti as a docker container. The client is deployed as a separate Docker container. The API runs inside the docker container using gunicorn on port 8080.
+The API is deployed to CSC Rahti as a docker container. The client is deployed as a separate Docker container to Rahti as well. The API runs inside the docker container using gunicorn on [https://burgirs.2.rahtiapp.fi/](https://burgirs.2.rahtiapp.fi/), to which the client then sends requests.
 
 ![image](https://github.com/user-attachments/assets/e3e0befb-f514-4d39-b39e-7a266c80d727)
 
@@ -236,10 +241,10 @@ List all components you are using and a description of the role and functionalit
 </details>
 
 ---
-- Our first component is the API itself, and it's the key functionality of the system. It's running with gunicorn.
-- The client is deployed in a separate Docker container. Alternatively it could be run locally on the user's computer. The client is made with Vite + React, using TypeScript. Any other web framework would have worked as well.
+- Our first component is the API itself, and it's the key functionality of the system.
+- The client is deployed in a separate Docker container. Alternatively it could be run locally on the user's computer. The client is made with Vite + React, using TypeScript. Any other web framework would have worked as well, or no framework at all. It could also be a mobile application.
 - Our database is SQLite, so it runs in the same container as the API. Here we could have used something more advanced, like PostgreSQL, to make it easier to handle write permissions in Rahti.
-- We are using CSC Rahti, so it handles all the networking and container management. Docker is used for easy deployment to Rahti, but we could have setup a VM and deploy the API using nginx without containers. Doing this would have made it easier to get the required permissions to write to the DB, as we would have more control.
+- We are using CSC Rahti, so it handles all the networking and container management. Docker is used for easy deployment to Rahti, but we could have setup a VM and deploy the API using nginx without containers. Doing this would have made it easier to get the required permissions to write to the DB, as we would have more control. But it could have otherwise been more time consuming.
 ---
 
 ## Deployment
@@ -290,8 +295,7 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Wiki, making the diagrams|Matias|3.5 h| 
+|Making the wiki for this section, updating old sections|Matias|6 h| 
 |Rest framework and Rahti deployment/configuration for API and client|Eemeli|16h| 
 |Developing the client, studying React and TypeScript|Markus|20h| 
-|||| 
-|||| 
+||||
