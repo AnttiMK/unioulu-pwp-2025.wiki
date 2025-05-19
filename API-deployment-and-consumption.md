@@ -299,7 +299,7 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Making the wiki for this section, updating old sections|Matias|6 h| 
+|Making the wiki for this section, updating old sections|Matias|7 h| 
 |Rest framework and Rahti deployment/configuration for API and client|Eemeli|16h| 
 |Developing the client, studying React and TypeScript|Markus|20h| 
 ||||
