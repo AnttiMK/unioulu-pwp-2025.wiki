@@ -57,15 +57,17 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |  Resource name       | Resource URL | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
 |Users|users/|Get all users, add new|GET, POST|yes|
-|User|users/<user_identifier>/|1 user, with ID|GET, DELETE|yes|
+|User|users/<user_id>/|1 user, with ID|GET, DELETE|yes|
 |Tables|tables/|all tables, add new|GET, POST|yes|
-|Menu|menu/|the whole menu, add new|GET, POST|yes|
+|Table|tables/<table_id>/|edit 1 table|GET, PUT, POST, DELETE|yes|
+|Menu|menu-items/|get whole menu, add new|GET, POST|yes|
+|Menu|menu-items/<menu_id>/|edit 1 item|GET, PUT, DELETE|yes|
 |Reservations|reservations/|get all reservations, add new|GET, POST|yes|
-|Reservations by user|users/<user_id>/reservations/|all reservations made by that user|GET|yes|
-|Reservation by id|reservations/<reservation_id>/|the reservation with this id|GET, PUT, DELETE|yes|
+|Reservations|users/<user_id>/reservations/|all reservations made by that user|GET|yes|
+|Reservation|reservations/<reservation_id>/|the reservation with this id|GET, PUT, DELETE|yes|
 |Orders|orders/|all orders|GET, POST|yes|
-|Orders by user|users/<user_id>/orders/|all orders made by that user|GET|yes|
-|Order by id|orders/<order_id>/|the order with this id|GET, PUT, DELETE|yes|
+|Orders|users/<user_id>/orders/|all orders made by that user|GET|yes|
+|Order|orders/<order_id>/|the order with this id|GET, PUT, DELETE|yes|
 ---
 
 ## Basic implementation
@@ -170,7 +172,7 @@ As of now, the API doesn't have versioning in it, making the addressability aspe
 
 Uniform interface:
 
-As can be seen from the table, every resource can be interacted with similar and consistent logic in the endpoints (first the name of the resource, and then the intended function, which can be possibly continued with a value, for example, "users/<user_identifier>/"). All paths use snake case.
+As can be seen from the table, every resource can be interacted with similar and consistent logic in the endpoints (first the name of the resource, and then the intended function, which can be possibly continued with a value, for example, "users/<user_identifier>/"). All paths use kebab-case, where applicable.
 
 For all resources the GET method is used to receive resource items, POST to add new resource items, DELETE deletes them and PUT updates a resource item with new values.
 
