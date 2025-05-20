@@ -56,18 +56,18 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource URL | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Users|users/|Get all users, add new|GET, POST|yes|
-|User|users/<user_id>/|1 user, with ID|GET, DELETE|yes|
-|Tables|tables/|all tables, add new|GET, POST|yes|
-|Table|tables/<table_id>/|edit 1 table|GET, PUT, POST, DELETE|yes|
-|Menu|menu-items/|get whole menu, add new|GET, POST|yes|
-|Menu|menu-items/<menu_id>/|edit 1 item|GET, PUT, DELETE|yes|
-|Reservations|reservations/|get all reservations, add new|GET, POST|yes|
-|Reservations|users/<user_id>/reservations/|all reservations made by that user|GET|yes|
-|Reservation|reservations/<reservation_id>/|the reservation with this id|GET, PUT, DELETE|yes|
-|Orders|orders/|all orders|GET, POST|yes|
-|Orders|users/<user_id>/orders/|all orders made by that user|GET|yes|
-|Order|orders/<order_id>/|the order with this id|GET, PUT, DELETE|yes|
+|Users|/api/users/|Get all users, add new|GET, PUT, POST|yes|
+|User|/api/users/<user_id>/| singular user based on ID |GET, DELETE|yes|
+|User Reservations|/api/users/<user_id>/reservations/|all reservations made by that user|GET|yes|
+|User Orders|users/<user_id>/orders/|all orders made by that user|GET|yes|
+|Tables|/api/tables/|all tables |GET, POST|yes|
+|Table|/api/tables/<table_id>/|singular table|GET, PUT, DELETE|yes|
+|Menu|/api/menu-items/|whole menu|GET, POST|yes|
+|Menu Item|/api/menu-items/<menu_item_id>/| singular menu item|GET, PUT, DELETE|yes|
+|Reservations|/api/reservations/|all reservations|GET, POST|yes|
+|Reservation|/api/reservations/<reservation_id>/|the reservation with this ID|GET, PUT, DELETE|yes|
+|Orders|/api/orders/|all orders|GET, POST|yes|
+|Order|/api/orders/<order_id>/|the order with this ID|GET, PUT, DELETE|yes|
 ---
 
 ## Basic implementation
