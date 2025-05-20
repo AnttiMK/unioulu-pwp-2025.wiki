@@ -66,6 +66,14 @@ We will implement an online restaurant order management system API. A restaurant
 
 The motivation for coming up with this idea is realizing how needed these kinds of services are and how useful it would be to create one. We thought that it would be interesting to develop one such a system ourselves. 
 
+**POST-MEETING EDIT**:
+
+Simplified and more uniform project core idea:
+
+A restaurant using this can use it to keep track of their menu, orders, seatings (tables), and reservations.
+
+End-users can utilize this API in viewing a restaurant's menu, and in making reservations and orders, and view important information about them.
+
 ---
 
 
@@ -112,6 +120,12 @@ Table is linked to the reservation id. Order contains Menu Items and Menu Items 
 
 The database is linked to some business logic of the restaurant that uses this API. Through HTTP requests and responses, the business logic can then be linked to clients, for both restaurant customers and staff. 
 
+**POST-MEETING EDIT**:
+
+"Ingredients" became obsolete, and was replaced by "Order Items", which tells how many of each item are included in an order. Order item includes its ID, the ID of the menu item and how many of that item are there.
+
+Things like "table having availability" and "users having reservations" were replaced by placing queries that show if a table is in use for a certain time already, or filtering reservations by the user ID.
+
 ---
 
 ## API uses
@@ -129,6 +143,16 @@ Describe at least one client and one service that could use your Web API. You mu
 ---
 
 Restaurant customers can use the API with, for example, a phone app to reserve tables, view the menu and place orders beforehand. The user will reserve a table with their name, and can place an order for the food. This will allow the restaurant to start preparing the food before the reservation starts, leading to decreased waiting times for customers. The restaurants can use the API to manage the orders, and their inventory. It could also provide business analytics based on the sold food and cost of ingredients. These would be estimates, as the true amount of ingredients used will vary.
+
+**POST-MEETING EDIT**:
+
+Simplified to users being able to create orders and reservations, but not specifically linking orders into reservations or vice versa, as there would be a need for unexploitable logic for cases such as users creating orders and reservations but never appearing, and if orders and reservations were combined, there could be great number of wasted food.
+
+A restaurant client could use this service in showing a menu, have options for users to create the orders and reservations, and "admin" pages for managing their restaurant.
+
+Ingredient-managing was cancelled for now as the amounts of ingredients used are estimates, and if a menu item became unavailable due to the API mistakenly showing "out of ingredients", it would reduce customers. This is maybe something the business logic has to figure out.
+
+We thought of the possibility of a food delivery service gaining information through this API about the orders to deliver, if we introduced an option to select between making in-restaurant or take-away orders.
 
 ---
 
