@@ -59,7 +59,7 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |Users|/api/users/|Get all users, add new|GET, PUT, POST|yes|
 |User|/api/users/<user_id>/| singular user based on ID |GET, DELETE|yes|
 |User Reservations|/api/users/<user_id>/reservations/|all reservations made by that user|GET|yes|
-|User Orders|users/<user_id>/orders/|all orders made by that user|GET|yes|
+|User Orders|/api/users/<user_id>/orders/|all orders made by that user|GET|yes|
 |Tables|/api/tables/|all tables |GET, POST|yes|
 |Table|/api/tables/<table_id>/|singular table|GET, PUT, DELETE|yes|
 |Menu|/api/menu-items/|whole menu|GET, POST|yes|
@@ -68,6 +68,8 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |Reservation|/api/reservations/<reservation_id>/|the reservation with this ID|GET, PUT, DELETE|yes|
 |Orders|/api/orders/|all orders|GET, POST|yes|
 |Order|/api/orders/<order_id>/|the order with this ID|GET, PUT, DELETE|yes|
+|Order Items|/api/order-items/|all order items|GET, POST|yes|
+|Order Item|/api/order-items/<order_item_id>/|the order item with this ID|GET, PUT, DELETE|yes|
 ---
 
 ## Basic implementation
