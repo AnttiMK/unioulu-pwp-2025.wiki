@@ -183,6 +183,8 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 :pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
 
+The client is also deployed [here](https://burgirsclient.2.rahtiapp.fi/).
+
 Logged in User viewing the menu
 
 ![image](https://github.com/user-attachments/assets/9f03f3df-c148-48b0-ab57-0299b94b3fa5)
