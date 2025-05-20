@@ -179,6 +179,18 @@ The GloriaFood API is used by 20,442 restaurants, according to their website. We
 
 [https://docs.opentable.com/](https://docs.opentable.com/)
 
+**POST-MEETING EDIT**:
+
+Some examples found for some functionalities of our plan:
+
+[Hapio](https://hapio.io/), API for booking, could function as an example for our reservation feature.
+
+[Yelp Reservations API](https://docs.developer.yelp.com/docs/reservation), allows integration of Yelp's reservation functions into other applications
+
+[Toast Menus API](https://doc.toasttab.com/doc/devguide/apiGettingMenuInformationFromTheMenusAPI.html), enables restaurant menu retrieval
+
+[Google FoodMenu](https://developers.google.com/my-business/reference/rest/v4/FoodMenus), allows menu management
+
 ---
 
 ## Use of AI
